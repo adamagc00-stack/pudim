@@ -1,0 +1,36 @@
+h1 {
+color:rgb(241, 241, 167);
+background-color:rgba(165, 42, 42, 0.952) ;
+animation-iteration-count: infinite;
+text-align: center;
+border-radius: 25px;
+}
+
+h2{
+    color:rgb(241, 241, 167);
+    background-color:rgba(165, 42, 42, 0.952) ;
+    text-align: center;
+    border-radius: 25px; 
+}
+
+h3{
+    color:rgb(241, 241, 167);
+    background-color:rgba(165, 42, 42, 0.952) ;
+    text-align: center;
+    border-radius: 25px; 
+}
+ p{
+text-decoration:solid;
+   text-align: justify;
+
+}
+
+
+#pudim{
+text-align: center;
+margin: 0px;
+border-radius: 15px;
+}
+ol{
+   text-align:left ;
+}
